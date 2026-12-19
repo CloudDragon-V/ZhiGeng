@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cn.zhigeng.brief.tests">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
+    <application android:label="知更简报测试" android:debuggable="true" android:allowBackup="false" />
+    <instrumentation android:name="cn.zhigeng.brief.AndroidSmoke"
+        android:targetPackage="cn.zhigeng.brief" android:functionalTest="true" />
+</manifest>

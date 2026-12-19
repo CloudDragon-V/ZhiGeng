@@ -1,0 +1,23 @@
+[
+  {"name":"user_screenshot","input":"一个日常购物产品案例：提速靠提前算好可复用的结果，而不是让大模型回答得更快。","expected":"一个日常购物产品案例：提速靠提前算好可复用的结果。"},
+  {"name":"direct_result_before_correction","input":"预先算好可复用的结果能够减少重复计算，而非提高模型的实时生成速度。","expected":"预先算好可复用的结果能够减少重复计算。"},
+  {"name":"whole_sentence_without_safe_extraction","input":"这并不意味着所有设备都已支持。该功能适用于ARM64 Mac。","expected":"该功能适用于ARM64 Mac。"},
+  {"name":"ordinary_negative_facts","input":"该设备不支持离线识别。升级未完成，服务启动失败。系统不能运行旧插件。公司没有取得批准，交付日期仍不确定。收益可能下降，取决于实际用量。","expected":"该设备不支持离线识别。升级未完成，服务启动失败。系统不能运行旧插件。公司没有取得批准，交付日期仍不确定。收益可能下降，取决于实际用量。"},
+  {"name":"numbering_repaired","input":"1. 这并不意味着市场已经回暖。\n\n2. 提速靠提前算好可复用的结果，而不是让大模型回答得更快。\n\n3. 小团队由此减少重复计算，调用量高时收益更明显。","expected":"1. 提速靠提前算好可复用的结果。\n\n2. 小团队由此减少重复计算，调用量高时收益更明显。"},
+  {"name":"all_templates_empty","input":"这不代表成本已经下降。关键不在于模型，而在于业务。","expected":""},
+  {"name":"conditional_not_promoted_to_fact","input":"如果提速靠提前算好可复用的结果，而不是让大模型回答得更快，就要修改调度方式。","expected":""},
+  {"name":"quoted_claim_not_clipped","input":"作者说“提速靠提前算好可复用的结果，而不是让大模型回答得更快”。系统使用本地缓存。","expected":"系统使用本地缓存。"},
+  {"name":"paired_contrast_not_flipped","input":"它不是加速模型，而是减少重复计算。缓存只服务重复请求。","expected":"缓存只服务重复请求。"},
+  {"name":"formatted_template_still_blocked","input":"这**并不意味着**体验已经改善。实测等待时间为3秒。","expected":"实测等待时间为3秒。"},
+  {"name":"zero_width_and_space_template","input":"这并\u200b不 意味着问题已经解决。现场已经恢复供电。","expected":"现场已经恢复供电。"},
+  {"name":"unsupported_defensive_tail","input":"增加了AVX兼容支持，但仍需验证性能。原有插件可以重新启动。","expected":"原有插件可以重新启动。"},
+  {"name":"genuine_caveat_not_stripped","input":"芯片耗电增加，电池续航缩短。新版没有修复显示故障。结果可能受到样本规模影响。","expected":"芯片耗电增加，电池续航缩短。新版没有修复显示故障。结果可能受到样本规模影响。"},
+  {"name":"humour_stays","input":"重复计算这份加班单终于不用每次重开，服务器也能少陪人熬夜。","expected":"重复计算这份加班单终于不用每次重开，服务器也能少陪人熬夜。"},
+  {"name":"clean_numbered_prose_unchanged","input":"1、谷物要记清数量和归属。\n\n2、账本把口粮和城市管理连在一起。","expected":"1、谷物要记清数量和归属。\n\n2、账本把口粮和城市管理连在一起。"},
+  {"name":"quoted_internal_sentence","input":"作者说“缓存可以提前算。它不是加速模型，而是减少重复计算。”。正常的独立观察保留。","expected":"正常的独立观察保留。"},
+  {"name":"equivalent_disclaimer_variants","input":"这并不表示服务已经恢复。这不等同于免费。这未必意味着需求增加。机器仍然不能启动。","expected":"机器仍然不能启动。"},
+  {"name":"indicate_template_variants","input":"这并不表明产品已经普及。这不表明成本已经下降。版本更新未完成。","expected":"版本更新未完成。"},
+  {"name":"necessity_template_variants","input":"这并不必然意味着收益增长。这不一定代表用户满意。本次测试用了30台设备。","expected":"本次测试用了30台设备。"},
+  {"name":"inference_template_variants","input":"不能由此推出行业需求上升。并不能因此证明所有团队都适用。施工期间不能由此路通行。","expected":"施工期间不能由此路通行。"},
+  {"name":"live_doorsdash_ai_reason","input":"一个日常购物产品案例：提速靠提前算好可复用的结果，而不是让模型回答得更快。","expected":"一个日常购物产品案例：提速靠提前算好可复用的结果。"}
+]

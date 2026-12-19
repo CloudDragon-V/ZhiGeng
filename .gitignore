@@ -1,0 +1,46 @@
+# Private data, credentials and signing
+.env
+.env.*
+.private/
+.emulator/
+*.p12
+*.pfx
+*.jks
+*.pem
+*.key
+*.keystore
+*.sqlite*
+*.db
+*.db-*
+*.log
+*signing-password*
+*credentials.json
+model-catalog.json
+local.properties
+# Python, build and verification output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.spec
+.pytest_cache/
+.coverage
+build/
+dist/
+dist-*/
+artifacts/
+releases/
+*.apk
+*.aab
+*.idsig
+*.zip
+*.exe
+*.dll
+*.class
+*.dex
+*.jar
+# Local tools
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

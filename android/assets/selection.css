@@ -1,0 +1,119 @@
+:is(#reader-scroll,.brief-card) :is(h1,.card-title,.title-translation,.reader-body,.comment-text) {
+  -webkit-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+}
+#selection-tools:not([hidden]) {
+  position: fixed;
+  z-index: 30;
+  left: 6px;
+  top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  padding: 5px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 3px 16px #0003;
+  width: max-content;
+  max-width: calc(100vw - 20px);
+  user-select: none;
+  -webkit-user-select: none;
+}
+#selection-tools button {
+  min-height: 40px;
+  min-width: 64px;
+  padding: 4px 11px;
+  color: var(--link);
+  background: var(--action);
+  border: 0;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+#selection-tools button:active, #selection-tools #selection-stop {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+#selection-tools span:empty { display:none; }
+#selection-tools span { padding: 0 5px; font-size: 12px; color: var(--danger); }
+#selection-result:not([hidden]) {
+  position: fixed;
+  max-height: calc(100vh - 86px);
+  overflow: auto;
+  width: min(470px, calc(100vw - 24px));
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 3px 16px #0003;
+  text-align: right;
+}
+#selection-result-text {
+  max-height: 38vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  text-align: left;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: var(--fg);
+  font: 16px/1.65 'LXGW WenKai GB Screen',serif;
+  margin-bottom: 8px;
+}
+#selection-result-close { margin-left: 8px; }
+#selection-translate[aria-busy] { opacity: .55; }
+
+.brief-card:is(.is-expanded,.has-title-translation) { height:auto; overflow:visible; }
+.brief-card:is(.is-expanded,.has-title-translation) .card-title {
+  display:block; -webkit-line-clamp:unset; font-size:max(var(--title-size),17px); line-height:1.45;
+}
+.title-translation {
+  color:var(--fg-soft); font:400 max(var(--title-size),16px)/1.5 'LXGW WenKai GB Screen',serif;
+  overflow-wrap:anywhere; cursor:text;
+}
+#reader-scroll .title-translation {font-size:var(--reader-size);margin:-6px 0 12px;}
+.inline-reading { cursor:text; padding:0 2px 4px; }
+.inline-reading .reader-meta { margin:0 0 10px; padding:1px 0 8px; }
+.inline-reading .reader-body { font-size:clamp(15px,calc(var(--reader-size) - 1px),26px); line-height:1.72; }
+.inline-reading[aria-busy=true] .reader-body {opacity:.6;}
+.inline-reading .reader-source {margin:14px 0 4px;padding-top:11px;}
+.inline-reading .reader-source h2 {margin-bottom:5px;}
+.inline-reading .reader-source>button {margin-bottom:4px;}
+.feed-list.with-inline {
+  --dock-height:56px;
+  margin-bottom:var(--dock-height);
+}
+.is-expanded .card-actions {
+  position:fixed; bottom:env(safe-area-inset-bottom); z-index:8;
+  left:calc(13px + env(safe-area-inset-left));right:calc(13px + env(safe-area-inset-right));
+  height:var(--dock-height);padding:4px 8px;gap:clamp(6px,2vw,14px);
+  background:var(--surface);border-top:1px solid var(--divider);
+}
+.is-expanded .card-actions button {min-height:36px;min-width:24px;font-size:max(var(--action-size),12px);}
+.is-expanded .card-actions .card-down {display:none;}
+.is-expanded .card-actions .read-full {
+  margin-left:auto;gap:8px;min-height:44px;padding:0 16px;
+  color:var(--on-accent);background:var(--accent);border-radius:24px;
+  font-weight:600;font-size:14px;box-shadow:0 2px 6px #28140024;
+}
+.is-expanded .card-actions .read-full::before {
+  content:"";width:7px;height:7px;border:solid currentColor;border-width:2px 2px 0 0;
+  transform:translateY(2px) rotate(-45deg);
+}
+.is-expanded .card-actions .read-full:active {transform:scale(.95);box-shadow:none;}
+.is-expanded .card-actions .comment-verb {display:inline;}
+@media(max-width:345px) {
+  .is-expanded .card-actions {padding-inline:4px;gap:5px;}
+  .is-expanded .card-actions .read-full {padding:0 12px;}
+  .is-expanded .card-actions .comment-verb {display:none;}
+  .is-expanded .card-actions .card-share span {display:none;}
+}
+@media(max-height:400px) {
+  .feed-list.with-inline {--dock-height:48px;}
+  .is-expanded .card-actions .read-full {min-height:40px;}
+  #selection-tools button {min-height:32px;}
+  #selection-result-text {max-height:24vh;}
+}

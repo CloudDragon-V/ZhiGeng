@@ -1,0 +1,9 @@
+LXGW WenKai GB Screen / 霞鹜文楷 GB 屏幕阅读版
+Pinned upstream release: v1.522
+Project: https://github.com/lxgw/LxgwWenKai-Screen
+Font: https://github.com/lxgw/LxgwWenKai-Screen/releases/download/v1.522/LXGWWenKaiGBScreen.ttf
+License: https://raw.githubusercontent.com/lxgw/LxgwWenKai-Screen/v1.522/OFL.txt
+Downloaded: 2026-12-02
+License: SIL Open Font License 1.1 (included in LXGWWenKai-OFL.txt)
+Unmodified upstream font, loaded inside the application; no system font installation.
+Reading titles, summaries, articles and comments share the regular face. Controls retain system sans-serif.

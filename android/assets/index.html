@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="desk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#f4eddf">
+  <title>知更简报</title>
+  <link rel="stylesheet" href="app.css">
+  <link rel="stylesheet" href="themes.css">
+  <link rel="stylesheet" href="selection.css">
+  <script src="app.js" defer></script>
+  <script src="selection.js" defer></script>
+</head>
+<body>
+<div id="app">
+  <header class="masthead">
+    <button id="brand" class="brand" aria-label="返回我的简报">简报</button>
+    <button id="refresh" aria-label="刷新 · 本地打乱顺序" title="本地打乱顺序">刷新</button>
+    <button id="fetch" class="primary">获取 10 条</button>
+    <nav class="quick-nav" aria-label="常用选项">
+      <button data-tab="saved">收藏</button>
+      <select id="feed-filter" aria-label="筛选简报">
+        <option value="">筛选</option><option value="unread">未读</option><option value="read">已读</option>
+        <option>时事</option><option>个人发展</option><option>生活见闻</option><option>兴趣探索</option>
+      </select>
+      <button data-tab="sources">来源</button><button data-tab="settings">偏好</button>
+      <button id="quick-chat">秘书</button>
+    </nav>
+    <button id="ai-settings" aria-controls="settings-page">AI 设置</button>
+    <button id="tools-open" aria-label="打开阅读工具" aria-haspopup="dialog">•••</button>
+  </header>
+  <main id="main">
+    <section id="feed-page" class="page active" aria-label="简报列表">
+      <div id="feed-list" class="feed-list" role="list" aria-label="简报内容"></div>
+      <div id="feed-empty" class="empty" hidden><span class="empty-symbol">阅</span><h1>留一点时间，了解世界</h1><p id="empty-message">获取第一份简报，重要变化会慢慢留在这里。</p><button id="empty-fetch" class="primary">获取 10 条</button><button id="empty-settings" class="text-button">设置 AI 与阅读偏好</button></div>
+    </section>
+    <section id="reader-page" class="page" aria-label="展开阅读" hidden>
+      <div class="reader-toolbar"><button id="reader-back">‹ 返回简报</button><span id="reader-position"></span><div><button id="reader-smaller" aria-label="缩小正文字号">A−</button><button id="reader-larger" aria-label="放大正文字号">A＋</button></div></div>
+      <article id="reader-scroll" class="reader-scroll"><p id="reader-category" class="eyebrow"></p><h1 id="reader-title"></h1><p id="reader-meta" class="reader-meta"></p><details id="reader-impact" class="reader-impact" hidden></details><div id="reader-summary" class="reader-body"></div><section id="reader-translation" class="reader-source" hidden><h2 class="eyebrow">原文翻译</h2><div id="reader-translation-body" class="reader-body" lang="zh-CN"></div><button id="reader-translate">翻译本文</button></section><section id="reader-interpretation" class="reader-source" hidden><h2 class="eyebrow">中文摘要</h2><div id="reader-interpretation-body" class="reader-body"></div></section><section id="reader-source" class="reader-source" hidden><button id="reader-source-toggle" aria-expanded="false" aria-controls="reader-source-body">展开来源正文</button><div id="reader-source-body" class="reader-body" hidden></div><section id="reader-tail" class="reader-source" hidden><h2 class="eyebrow">后文翻译</h2><div id="reader-tail-body" class="reader-body" lang="zh-CN"></div></section></section><div class="reader-actions"><button id="reader-save">收藏</button><button id="reader-discuss">与秘书聊聊</button><button id="reader-summarize">AI 整理</button><button id="reader-comments-load">评论</button><button id="reader-original">阅读原文 ↗</button><button id="reader-delete" class="danger">删除</button></div><section id="comments-section" class="comments" hidden><div id="reader-comments"></div></section><div class="reader-pagination"><button id="previous">← 上一篇</button><button id="next">下一篇 →</button></div></article>
+    </section>
+    <section id="sources-page" class="page scroll-page" hidden aria-label="信息来源">
+      <div class="page-heading"><span class="eyebrow">INFORMATION SOURCES</span><h1>信息来源</h1><p id="sources-count" aria-live="polite"></p></div>
+      <div class="source-filters">
+        <input id="sources-search" type="search" aria-label="搜索来源" placeholder="名称或网址" autocomplete="off" spellcheck="false">
+        <select id="sources-filter" aria-label="筛选来源"><option value="">全部来源</option><option value="2026-12">本次新增</option><option value="english">英语阅读</option><option value="stories">小说与短文</option><option>时事</option><option>个人发展</option><option>生活见闻</option><option>兴趣探索</option><option value="enabled">已启用</option><option value="disabled">已停用</option></select>
+      </div>
+      <details id="source-add"><summary>添加 RSS 订阅</summary>
+        <form id="add-source-form" class="panel"><label>名称<input id="source-name" required maxlength="80" placeholder="这份订阅的名称"></label><label>RSS 地址<input id="source-url" required type="url" placeholder="https://example.com/feed" autocapitalize="off" spellcheck="false"></label><label>栏目<select id="source-category"><option>时事</option><option>个人发展</option><option>生活见闻</option><option>兴趣探索</option></select></label><button class="primary" type="submit">添加订阅</button></form>
+      </details>
+      <div id="sources-list"></div>
+    </section>
+    <section id="settings-page" class="page scroll-page" hidden aria-label="偏好设置"><div class="page-heading"><span class="eyebrow">MAKE IT YOUR OWN</span><h1>按自己的节奏读</h1></div><form id="settings-form"><section class="panel"><h2>阅读偏好</h2>
+      <label class="switch-row"><span>英语阅读</span><input id="english" type="checkbox" checked></label>
+      <label class="switch-row"><span>小说与短文</span><input id="stories" type="checkbox" checked></label>
+      <p class="hint">开启后优先选入，每类争取一篇。关闭后照常轮换，可在“来源”里停用单个订阅。</p>
+      <label for="profile">希望了解什么</label><textarea id="profile" rows="5" maxlength="5000" placeholder="关注的时事、个人发展方向、希望少看到的内容……"></textarea><p class="hint">也可以和阅读秘书讨论，再采纳它整理的偏好。</p></section><section id="ai-panel" class="panel"><h2>AI 设置</h2><label>服务商<select id="provider"><option value="openai">OpenAI</option><option value="deepseek">DeepSeek</option></select></label><label>模型<input id="model" maxlength="200" list="models" autocapitalize="off" spellcheck="false" required><datalist id="models"></datalist></label><div class="model-row"><button id="load-models" type="button">读取可用模型</button><span id="model-status" class="hint"></span></div><label>可选模型<select id="model-picker" aria-label="服务器返回的可选模型"><option value="">读取列表后选择，也可直接填写</option></select></label><label>API 密钥<input id="api-key" type="password" autocomplete="off" maxlength="500" autocapitalize="off" spellcheck="false" placeholder="输入后保存，不会回显"></label><p id="key-status" class="key-status"></p><div class="button-row"><button id="save-key" type="button">保存密钥</button><button id="delete-key" type="button" class="text-button danger">删除当前密钥</button></div></section><section class="panel"><h2>朝夕两份简报</h2><div class="time-row"><label>早报<input id="morning" type="time" required value="08:00"></label><label>晚报<input id="evening" type="time" required value="20:00"></label></div><label class="switch-row"><span>启用早晚推送</span><input id="notifications" type="checkbox" checked></label><button id="notification-permission" type="button">允许通知</button><p class="hint">按北京时间安排。系统省电限制可能使后台推送延后。</p></section><button type="submit" class="primary save-preferences">保存偏好与设置</button></form><section class="panel"><h2>历史简报</h2><div class="history-controls"><button id="settings-clear" class="danger">清空历史简报</button><button id="settings-undo" hidden>恢复已清空简报</button></div><p class="hint">保留收藏、偏好和密钥。已清空的简报可在本机恢复。</p></section><p class="version">知更简报 · Android 1.26.0</p></section>
+  </main>
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+</div>
+<dialog id="tools-dialog" aria-label="常用功能">
+  <div class="dialog-heading"><h2>常用功能</h2><button id="tools-close" aria-label="关闭常用功能">×</button></div>
+  <div class="menu-actions"><button id="menu-refresh">刷新 · 本地换序</button><button id="menu-fetch" class="primary">获取 10 条</button></div>
+  <nav class="tool-nav" aria-label="转到页面"><button data-page="home" class="selected">简报</button><button data-page="saved">收藏</button><button data-page="sources">来源</button><button data-page="settings">偏好</button></nav>
+  <div class="edition-row"><span id="edition-date"></span><span id="feed-count" class="muted"></span></div>
+  <div class="feed-buttons"><button id="assistant-open" aria-label="打开阅读秘书">阅读秘书</button><button id="menu-back" hidden>返回简报</button></div>
+  <div class="history-controls"><button id="clear-history" class="danger">清空历史简报</button><button id="undo-history" hidden>恢复已清空简报</button></div>
+  <details id="card-menu" class="menu-group" hidden open><summary id="card-menu-title">当前简报</summary><div class="menu-article-controls">
+    <button id="menu-previous">← 上一篇</button><button id="menu-next">下一篇 →</button><button id="card-menu-read">阅读全文</button><button id="card-menu-save">收藏简报</button><button id="card-menu-original">阅读原文 ↗</button><button id="card-menu-share">分享简报</button><button id="card-menu-comments">评论</button><button id="card-menu-edit">AI 整理</button><button id="card-menu-chat">与秘书聊聊</button><button id="card-menu-delete" class="danger">删除简报</button>
+  </div></details>
+  <label class="theme-control" for="theme-select">阅读主题<select id="theme-select"><option value="desk">书桌</option><option value="sky">炫彩·蓝天白云</option><option value="stars">炫彩·漫天群星</option><option value="plain">简朴</option></select><span id="theme-status" role="status" aria-live="polite"></span></label>
+  <div class="reading-controls" aria-label="列表缩放"><div class="zoom-control"><button id="zoom-out" aria-label="缩小列表字号">A−</button><input id="zoom" type="range" min="70" max="130" step="5" value="100" aria-label="阅读缩放百分比"><button id="zoom-in" aria-label="放大列表字号">A＋</button><output id="zoom-label">100%</output></div><button id="fit-five" aria-pressed="true" class="fit active">至少5条</button></div>
+  <div id="menu-reader-zoom" class="feed-buttons" hidden><span>正文字号</span><button id="menu-reader-smaller">A−</button><button id="menu-reader-larger">A＋</button></div>
+</dialog>
+<div id="assistant-shade" class="assistant-shade" hidden></div>
+<aside id="assistant" class="assistant" aria-label="阅读秘书" hidden><header class="assistant-header"><div><h2>阅读秘书</h2><p id="assistant-model">聊阅读，也聊你的偏好</p></div><button id="assistant-close" aria-label="收起阅读秘书">×</button></header><div id="assistant-context" class="assistant-context"></div><div id="chat-messages" class="chat-messages" aria-live="polite"></div><div id="preference-proposal" class="preference-proposal" hidden><p>秘书整理了新的阅读偏好</p><p id="proposal-text"></p><button id="apply-proposal">采纳这份偏好</button></div><form id="chat-form" class="chat-composer"><label class="sr-only" for="chat-input">给阅读秘书发消息</label><textarea id="chat-input" placeholder="这件事对我有什么影响？" rows="2" maxlength="4000"></textarea><div><span id="chat-status">围绕当前文章或阅读偏好交流</span><button id="chat-send" type="submit" aria-label="发送消息">↑</button></div></form></aside>
+<dialog id="confirm-dialog"><h2 id="confirm-title">确认删除</h2><p id="confirm-message"></p><div class="button-row"><button id="confirm-cancel">取消</button><button id="confirm-ok" class="primary">确认</button></div></dialog>
+</body>
+</html>

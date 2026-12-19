@@ -1,0 +1,250 @@
+[
+  {
+    "name": "News in Levels · 分级英语精读（三级）",
+    "kind": "rss",
+    "url": "https://www.newsinlevels.com/level/level-3/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "reading": "english"
+  },
+  {
+    "name": "Merriam-Webster · 每日一词",
+    "kind": "rss",
+    "url": "https://www.merriam-webster.com/wotd/feed/rss2",
+    "category": "个人发展",
+    "enabled": true,
+    "reading": "english"
+  },
+  {
+    "name": "EnglishCentral · 日常表达与面试",
+    "kind": "rss",
+    "url": "https://www.englishcentral.com/blog/en/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "reading": "english"
+  },
+  {
+    "name": "ESLBuzz · 词义辨析与语法",
+    "kind": "rss",
+    "url": "https://eslbuzz.com/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "reading": "english"
+  },
+  {
+    "name": "Science News Explores · 科普英语",
+    "kind": "rss",
+    "url": "https://www.snexplores.org/feed",
+    "category": "兴趣探索",
+    "enabled": true,
+    "reading": "english"
+  },
+  {
+    "name": "The Write Practice · 英文写作练习",
+    "kind": "rss",
+    "url": "https://thewritepractice.com/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "reading": "english"
+  },
+  {
+    "name": "Oxford University Press · 词源与用法",
+    "kind": "rss",
+    "url": "https://blog.oup.com/category/language-words/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "reading": "english"
+  },
+  {
+    "name": "English Plus · 英语知识精读",
+    "kind": "rss",
+    "url": "https://englishpluspodcast.com/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "reading": "english"
+  },
+  {
+    "name": "Business English Pod · 职场与求职英语",
+    "kind": "rss",
+    "url": "https://www.businessenglishpod.com/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "reading": "english"
+  },
+  {
+    "name": "Writer’s Digest · 英文创作与访谈",
+    "kind": "rss",
+    "url": "https://www.writersdigest.com/feed",
+    "category": "兴趣探索",
+    "enabled": true,
+    "reading": "english"
+  },
+  {
+    "name": "English Current · 分级阅读与讨论",
+    "kind": "rss",
+    "url": "https://www.englishcurrent.com/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "reading": "english"
+  },
+  {
+    "name": "NewsForKids · 浅易英语新闻",
+    "kind": "rss",
+    "url": "https://newsforkids.net/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "reading": "english"
+  },
+  {
+    "name": "All Ears English · 情景口语与表达",
+    "kind": "rss",
+    "url": "https://www.allearsenglish.com/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "reading": "english"
+  },
+  {
+    "name": "SCP 中文站 · 科幻奇谈",
+    "kind": "rss",
+    "url": "https://scp-wiki-cn.wikidot.com/feed/pages/tags/%E6%95%85%E4%BA%8B",
+    "category": "兴趣探索",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "刑辩人在路上 · 人间故事",
+    "kind": "rss",
+    "url": "https://xingbianren.cn/feed.php",
+    "category": "生活见闻",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "Every Day Fiction · 每日英文故事",
+    "kind": "rss",
+    "url": "https://everydayfiction.com/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "百世庵笔记 · 人文随笔",
+    "kind": "rss",
+    "url": "https://white-ceiling.bearblog.dev/feed/",
+    "category": "生活见闻",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "Fractured Lit · 英语闪小说",
+    "kind": "rss",
+    "url": "https://fracturedlit.com/category/flash-fiction/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "后室中文站 · 奇幻短篇",
+    "kind": "rss",
+    "url": "https://backrooms-wiki-cn.wikidot.com/feed/pages/tags/%E6%95%85%E4%BA%8B",
+    "category": "兴趣探索",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "太隐 · 生活散文",
+    "kind": "rss",
+    "url": "https://wangyurui.com/feed.xml",
+    "category": "生活见闻",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "Guilty · 悬疑微小说",
+    "kind": "rss",
+    "url": "https://guiltycrimemag.com/flash/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "闲人LIFE · 旅行故事",
+    "kind": "rss",
+    "url": "https://www.xianrenlife.com/feeds/posts/default",
+    "category": "生活见闻",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "Fiction on the Web · 英语短篇",
+    "kind": "rss",
+    "url": "https://www.fictionontheweb.co.uk/feeds/posts/default",
+    "category": "兴趣探索",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "BIOS monthly · 人物故事",
+    "kind": "rss",
+    "url": "https://www.biosmonthly.com/rss.xml",
+    "category": "生活见闻",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "心的道理 · 思辨随笔",
+    "kind": "rss",
+    "url": "https://stephenleng.com/cn/feed/",
+    "category": "生活见闻",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "SmokeLong · 当代微型小说",
+    "kind": "rss",
+    "url": "https://www.smokelong.com/stories/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "Flash Fiction Magazine · 一日一篇",
+    "kind": "rss",
+    "url": "https://flashfictionmagazine.com/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "365 Tomorrows · 科幻小故事",
+    "kind": "rss",
+    "url": "https://www.365tomorrows.com/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "Uncanny · 奇幻与科幻小说",
+    "kind": "rss",
+    "url": "https://www.uncannymagazine.com/type/fiction/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "The Common · 各地文学故事",
+    "kind": "rss",
+    "url": "https://www.thecommononline.org/category/fiction/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "reading": "stories"
+  },
+  {
+    "name": "Beneath Ceaseless Skies · 幻想短篇",
+    "kind": "rss",
+    "url": "https://www.beneath-ceaseless-skies.com/stories/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "reading": "stories"
+  }
+]

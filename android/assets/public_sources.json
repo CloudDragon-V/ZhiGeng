@@ -1,0 +1,1657 @@
+[
+  {
+    "name": "GitHub · 近期高星项目",
+    "kind": "github",
+    "url": "https://github.com/trending",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "AWS · 机器学习",
+    "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Aeon · 思想与文化",
+    "url": "https://aeon.co/feed.rss",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Ars Technica · 科技文化",
+    "url": "https://feeds.arstechnica.com/arstechnica/index",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Atlas Obscura · 世界奇闻",
+    "url": "https://www.atlasobscura.com/feeds/latest",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "BBC · 全球新闻",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "BBC · 艺术与娱乐",
+    "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "CNBC · 全球经济",
+    "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "Cloudflare · 工程实践",
+    "url": "https://blog.cloudflare.com/rss/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Eater · 饮食文化",
+    "url": "https://www.eater.com/rss/index.xml",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "France 24 · 国际",
+    "url": "https://www.france24.com/en/rss",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "GitHub · 产品更新",
+    "url": "https://github.blog/changelog/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "GitHub · 官方博客",
+    "url": "https://github.blog/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Go · 语言实践",
+    "url": "https://go.dev/blog/feed.atom",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Google DeepMind · 研究",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "HelloGitHub · 开源项目",
+    "url": "https://hellogithub.com/rss",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "IEEE Spectrum · 机器人",
+    "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "JSTOR Daily · 历史与社会",
+    "url": "https://daily.jstor.org/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Kubernetes · 云原生",
+    "url": "https://kubernetes.io/feed.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Language Log · 语言现象",
+    "url": "https://languagelog.ldc.upenn.edu/nll/?feed=rss2",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Lit Hub · 文学阅读",
+    "url": "https://lithub.com/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "MIT News · 科研新闻",
+    "url": "https://news.mit.edu/rss/feed",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "MIT Technology Review · 科技观察",
+    "url": "https://www.technologyreview.com/feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Martin Fowler · 软件设计",
+    "url": "https://martinfowler.com/feed.atom",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "NPR · 文化艺术",
+    "url": "https://feeds.npr.org/1008/rss.xml",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "NPR · 新闻",
+    "url": "https://feeds.npr.org/1001/rss.xml",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "NVIDIA · 技术博客",
+    "url": "https://developer.nvidia.com/blog/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Nature · 科研动态",
+    "url": "https://www.nature.com/nature.rss",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Open Culture · 人文课程",
+    "url": "https://www.openculture.com/feed",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "OpenAI · 研究与产品",
+    "url": "https://openai.com/news/rss.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Psyche · 心理与生活",
+    "url": "https://psyche.co/feed",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Python · 官方动态",
+    "url": "https://blog.python.org/feeds/posts/default",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Quanta · 数学与科学",
+    "url": "https://www.quantamagazine.org/feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Real Python · 编程实践",
+    "url": "https://realpython.com/atom.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Robohub · 机器人研究",
+    "url": "https://robohub.org/feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Rust · 语言动态",
+    "url": "https://blog.rust-lang.org/feed.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "ScienceAlert · 科学新发现",
+    "url": "https://www.sciencealert.com/feed",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "ScienceDaily · 科研快讯",
+    "url": "https://www.sciencedaily.com/rss/all.xml",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Simon Willison · AI 应用",
+    "url": "https://simonwillison.net/atom/everything/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Smithsonian · 历史与文化",
+    "url": "https://www.smithsonianmag.com/rss/latest_articles/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Stack Overflow · 开发者博客",
+    "url": "https://stackoverflow.blog/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "TechCrunch · 创业",
+    "url": "https://techcrunch.com/feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "The Conversation · 学者解读",
+    "url": "https://theconversation.com/global/articles.atom",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "The Marginalian · 人文随笔",
+    "url": "https://www.themarginalian.org/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "The Robot Report · 机器人",
+    "url": "https://www.therobotreport.com/feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "The Verge · 科技趋势",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "V2EX · 创意工作者",
+    "url": "https://www.v2ex.com/index.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Wired · 技术与社会",
+    "url": "https://www.wired.com/feed/rss",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "arXiv · 机器人学",
+    "url": "https://rss.arxiv.org/rss/cs.RO",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "arXiv · 计算机视觉",
+    "url": "https://rss.arxiv.org/rss/cs.CV",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "中央社 · 两岸新闻",
+    "url": "https://feeds.feedburner.com/rsscna/mainland",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "半岛电视台 · 国际",
+    "url": "https://www.aljazeera.com/xml/rss/all.xml",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "博客园 · 技术文章",
+    "url": "https://feed.cnblogs.com/blog/sitehome/rss",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "卫报 · 书评",
+    "url": "https://www.theguardian.com/books/rss",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "卫报 · 国际新闻",
+    "url": "https://www.theguardian.com/world/rss",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "小众软件 · 实用工具",
+    "url": "https://www.appinn.com/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "开源中国 · 行业资讯",
+    "url": "https://www.oschina.net/news/rss",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "微软研究院 · 研究",
+    "url": "https://www.microsoft.com/en-us/research/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "德国之声 · 世界新闻",
+    "url": "https://rss.dw.com/rdf/rss-en-world",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "德国之声 · 中文",
+    "url": "https://rss.dw.com/rdf/rss-chi-all",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "掘金 · 技术社区",
+    "url": "https://juejin.cn/rss",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "机核 · 游戏与文化",
+    "url": "https://www.gcores.com/rss",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "极客公园 · 科技",
+    "url": "https://www.geekpark.net/rss",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "法广 · 中文国际新闻",
+    "url": "https://www.rfi.fr/cn/rss",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "游研社 · 游戏文化",
+    "url": "https://www.yystv.cn/rss/feed",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "爱范儿 · 创新技术",
+    "url": "https://www.ifanr.com/feed",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "联合国 · 全球新闻",
+    "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "蓝点网 · 软件资讯",
+    "url": "https://www.landiannews.com/feed",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "阮一峰 · 科技爱好者周刊",
+    "url": "https://www.ruanyifeng.com/blog/atom.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "雷峰网 · 前沿科技",
+    "url": "https://www.leiphone.com/feed",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "香港政府 · 新闻公报",
+    "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "香港电台 · 国际新闻",
+    "url": "https://rthk.hk/rthk/news/rss/e_expressnews_einternational.xml",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "36氪 · 创业资讯",
+    "url": "https://www.36kr.com/feed",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "AWS 中文 · 云计算实践",
+    "url": "https://aws.amazon.com/cn/blogs/china/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Another Dayu · 阅读笔记",
+    "url": "https://anotherdayu.com/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Archaeology · 考古发现",
+    "url": "https://archaeology.org/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Arduino · 嵌入式实践",
+    "url": "https://blog.arduino.cc/feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Ask a Manager · 求职与职场",
+    "url": "https://www.askamanager.org/feed",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "BBC · 商业财经",
+    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "BBC · 教育",
+    "url": "https://feeds.bbci.co.uk/news/education/rss.xml",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Berkeley AI Research · 人工智能",
+    "url": "https://bair.berkeley.edu/blog/feed.xml",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Cambridge Dictionary · 词汇",
+    "url": "https://dictionaryblog.cambridge.org/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Carbon Brief · 气候政策",
+    "url": "https://www.carbonbrief.org/feed/",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "Colossal · 艺术设计",
+    "url": "https://www.thisiscolossal.com/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Data4Fun · 数据实践",
+    "url": "https://data4fun.cc/index.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Databricks · 数据工程",
+    "url": "https://www.databricks.com/feed",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Dezeen · 建筑与设计",
+    "url": "https://www.dezeen.com/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Docker · 开发与部署",
+    "url": "https://www.docker.com/blog/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "DuckDB · 数据分析",
+    "url": "https://duckdb.org/feed.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "ESA · 轨道与卫星",
+    "url": "https://www.esa.int/rssfeed/TopNews",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "EarthSky · 天文观测",
+    "url": "https://earthsky.org/feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "EnglishClub · 英语学习",
+    "url": "https://www.englishclub.com/efl/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Eurogamer · 游戏世界",
+    "url": "https://www.eurogamer.net/feed",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "GitLab · 工程实践",
+    "url": "https://about.gitlab.com/atom.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Good News Network · 生活新鲜事",
+    "url": "https://www.goodnewsnetwork.org/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Google AI · 研究博客",
+    "url": "https://blog.google/technology/ai/rss/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Meta · 工程技术",
+    "url": "https://engineering.fb.com/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Google · 开源工程",
+    "url": "https://opensource.googleblog.com/feeds/posts/default",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Google · 技术与产品",
+    "url": "https://blog.google/rss",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Hackaday · 硬件与创客",
+    "url": "https://hackaday.com/feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "History Extra · 历史人物",
+    "url": "https://www.historyextra.com/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "JetBrains · Python 开发",
+    "url": "https://blog.jetbrains.com/pycharm/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Jimmy Song · 云原生与 AI",
+    "url": "https://jimmysong.io/index.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "KDnuggets · 数据分析",
+    "url": "https://www.kdnuggets.com/feed",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Longreads · 长篇报道",
+    "url": "https://longreads.com/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "MAKE · 工程与创造",
+    "url": "https://makezine.com/feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "MIT · 人工智能",
+    "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Machine Learning Mastery · 机器学习",
+    "url": "https://machinelearningmastery.com/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Macin · 城市与旅行",
+    "url": "https://www.macin.org/atom.xml",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Markon Review · 游戏与文化",
+    "url": "https://markonreview.com/rss/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Mozilla · 开放网络",
+    "url": "https://blog.mozilla.org/en/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "NVIDIA 中文 · AI 应用",
+    "url": "https://blogs.nvidia.cn/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Nautilus · 自然与人",
+    "url": "https://nautil.us/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Nintendo Life · 游戏",
+    "url": "https://www.nintendolife.com/feeds/latest",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Ollama · 本地模型",
+    "url": "https://ollama.com/blog/rss.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Our World in Data · 数据观察",
+    "url": "https://ourworldindata.org/atom.xml",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "PC Gamer · 游戏资讯",
+    "url": "https://www.pcgamer.com/rss/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "PanSci · 泛科学",
+    "url": "https://pansci.asia/feed",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Phodal · 软件工程",
+    "url": "https://www.phodal.com/blog/feeds/rss/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Phys.org · 科学与物理",
+    "url": "https://phys.org/rss-feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Physics World · 物理学",
+    "url": "https://physicsworld.com/feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Planet Python · 开发者社区",
+    "url": "https://planetpython.org/rss20.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "PostgreSQL · 数据库",
+    "url": "https://www.postgresql.org/news.rss",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "ProPublica · 调查报道",
+    "url": "https://www.propublica.org/feeds/propublica/main",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "Public Domain Review · 历史档案",
+    "url": "https://publicdomainreview.org/rss.xml",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "ROS · 机器人社区",
+    "url": "https://discourse.ros.org/latest.rss",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Raspberry Pi · 树莓派",
+    "url": "https://www.raspberrypi.com/news/feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Robotics and Automation News · 自动化",
+    "url": "https://roboticsandautomationnews.com/feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Rock Paper Shotgun · 游戏评论",
+    "url": "https://www.rockpapershotgun.com/feed",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Scientific American · 科普",
+    "url": "https://www.scientificamerican.com/platform/syndication/rss/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Space.com · 航天与天文",
+    "url": "https://www.space.com/feeds/all",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "Stripe · 支付与工程",
+    "url": "https://stripe.com/blog/feed.rss",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "The Conversation · 人文艺术",
+    "url": "https://theconversation.com/us/arts/articles.atom",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "The Conversation · 教育",
+    "url": "https://theconversation.com/us/education/articles.atom",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "The Decoder · AI 行业",
+    "url": "https://the-decoder.com/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "The New Stack · 软件架构",
+    "url": "https://thenewstack.io/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "The Paris Review · 文学随笔",
+    "url": "https://www.theparisreview.org/blog/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "The Planetary Society · 行星科学",
+    "url": "https://www.planetary.org/rss/articles",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "The Points Guy · 旅行生活",
+    "url": "https://thepointsguy.com/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "Towards Data Science · 数据科学",
+    "url": "https://towardsdatascience.com/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Ubuntu · Linux 生态",
+    "url": "https://ubuntu.com/blog/feed",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "V2EX · 招聘与求职",
+    "url": "https://www.v2ex.com/feed/jobs.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "Vox · 解释新闻",
+    "url": "https://www.vox.com/rss/index.xml",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "arXiv · 机器学习",
+    "url": "https://rss.arxiv.org/rss/cs.LG",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "arXiv · 语言与计算",
+    "url": "https://rss.arxiv.org/rss/cs.CL",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "freeCodeCamp · 编程课堂",
+    "url": "https://www.freecodecamp.org/news/rss/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "laike9m · Python 与开发",
+    "url": "https://laike9m.com/blog/rss/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "中国新闻网 · 国内",
+    "url": "https://www.chinanews.com.cn/rss/china.xml",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "中国新闻网 · 教育",
+    "url": "https://www.chinanews.com.cn/rss/edu.xml",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "中国新闻网 · 文化",
+    "url": "https://www.chinanews.com.cn/rss/culture.xml",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "中国新闻网 · 生活",
+    "url": "https://www.chinanews.com.cn/rss/life.xml",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "中国新闻网 · 社会",
+    "url": "https://www.chinanews.com.cn/rss/society.xml",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "中国新闻网 · 财经",
+    "url": "https://www.chinanews.com.cn/rss/finance.xml",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "中央社 · 国际",
+    "url": "https://feeds.feedburner.com/rsscna/intworld",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "中央社 · 社会",
+    "url": "https://feeds.feedburner.com/rsscna/social",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "中央社 · 财经",
+    "url": "https://feeds.feedburner.com/rsscna/finance",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "印度时报 · 国际新闻",
+    "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "报导者 · 深度报道",
+    "url": "https://www.twreporter.org/a/rss2.xml",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "拾月 · 生活观察",
+    "url": "https://www.skyue.com/feed/",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "新加坡 CNA · 亚洲",
+    "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "明报 · 港闻",
+    "url": "https://news.mingpao.com/rss/ins/s00001.xml",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "普林斯顿大学 · 科研",
+    "url": "https://www.princeton.edu/feed",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "水八口 · 生活手记",
+    "url": "https://shuiba.co/feed",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "潮流周刊 · 工具与技术",
+    "url": "https://weekly.tw93.fun/rss.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "澳广 ABC · 世界",
+    "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "独立开发者 · Tw93",
+    "url": "https://tw93.fun/feed.xml",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "理想生活实验室 · 设计",
+    "url": "https://www.toodaylab.com/feed",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "电脑玩物 · 效率工具",
+    "url": "https://www.playpcesor.com/feeds/posts/default",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "皮尤研究中心 · 社会调查",
+    "url": "https://www.pewresearch.org/feed/",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "研之有物 · 中研院",
+    "url": "https://research.sinica.edu.tw/feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "科学空间 · 机器学习",
+    "url": "https://spaces.ac.cn/feed",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "科技新报 · 科技与产业",
+    "url": "https://technews.tw/feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "美团 · 技术团队",
+    "url": "https://tech.meituan.com/feed/",
+    "kind": "rss",
+    "category": "个人发展",
+    "enabled": true
+  },
+  {
+    "name": "虎嗅 · 商业观察",
+    "url": "https://rss.huxiu.com/",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "虹线 · 互联网观察",
+    "url": "https://1q43.blog/feed",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "量子计算 · Quantum Computing Report",
+    "url": "https://quantumcomputingreport.com/feed/",
+    "kind": "rss",
+    "category": "兴趣探索",
+    "enabled": true
+  },
+  {
+    "name": "雷蒙三十 · 工作效率",
+    "url": "https://raymondhouch.com/feed",
+    "kind": "rss",
+    "category": "生活见闻",
+    "enabled": true
+  },
+  {
+    "name": "香港自由新闻 · 本地观察",
+    "url": "https://hongkongfp.com/feed/",
+    "kind": "rss",
+    "category": "时事",
+    "enabled": true
+  },
+  {
+    "name": "经济日报（台湾） · 财经要闻",
+    "kind": "rss",
+    "url": "https://money.udn.com/rssfeed/news/1001/5591/0?ch=money",
+    "category": "时事",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "INSIDE · 数字产业",
+    "kind": "rss",
+    "url": "https://www.inside.com.tw/feed/rss",
+    "category": "时事",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "人人都是产品经理 · 产品实践",
+    "kind": "rss",
+    "url": "https://www.woshipm.com/feed",
+    "category": "个人发展",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "月光博客 · 城市与网络",
+    "kind": "rss",
+    "url": "https://www.williamlong.info/rss.xml",
+    "category": "生活见闻",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "钛媒体 · 商业分析",
+    "kind": "rss",
+    "url": "https://www.tmtpost.com/rss.xml",
+    "category": "时事",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "槽边往事 · 人情随笔",
+    "kind": "rss",
+    "url": "https://www.hecaitou.com/feeds/posts/default",
+    "category": "生活见闻",
+    "enabled": true,
+    "added": "2026-12",
+    "reading": "stories"
+  },
+  {
+    "name": "老张博客 · 生活手记",
+    "kind": "rss",
+    "url": "https://laozhang.org/feed/",
+    "category": "生活见闻",
+    "enabled": true,
+    "added": "2026-12",
+    "reading": "stories"
+  },
+  {
+    "name": "静风说 · 城市漫步与游记",
+    "kind": "rss",
+    "url": "https://www.jfsay.com/feed/",
+    "category": "生活见闻",
+    "enabled": true,
+    "added": "2026-12",
+    "reading": "stories"
+  },
+  {
+    "name": "阅读前哨站 · 读书与成长",
+    "kind": "rss",
+    "url": "https://readingoutpost.com/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "中央社 · 艺术文化",
+    "kind": "rss",
+    "url": "https://feeds.feedburner.com/rsscna/culture",
+    "category": "兴趣探索",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "跟着领队玩 · 台湾旅行",
+    "kind": "rss",
+    "url": "https://taiwantour.info/feed/",
+    "category": "生活见闻",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "科技报橘 · AI 与产业",
+    "kind": "rss",
+    "url": "https://buzzorange.com/techorange/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "PyTorch · 训练与推理优化",
+    "kind": "rss",
+    "url": "https://pytorch.org/blog/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Hugging Face · 模型实验与部署",
+    "kind": "rss",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "category": "个人发展",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "LearnOpenCV · 视觉工程实战",
+    "kind": "rss",
+    "url": "https://learnopencv.com/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Roboflow · 视觉模型实战",
+    "kind": "rss",
+    "url": "https://blog.roboflow.com/rss/",
+    "category": "个人发展",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Polars · 数据处理",
+    "kind": "rss",
+    "url": "https://pola.rs/rss.xml",
+    "category": "个人发展",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "SparkFun · 传感器与硬件实战",
+    "kind": "rss",
+    "url": "https://news.sparkfun.com/feeds/news",
+    "category": "兴趣探索",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Embedded.com · 嵌入式工程",
+    "kind": "rss",
+    "url": "https://www.embedded.com/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "PX4 · 开源飞控与仿真",
+    "kind": "rss",
+    "url": "https://px4.io/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Miguel Grinberg · Python 与 Web 实战",
+    "kind": "rss",
+    "url": "https://blog.miguelgrinberg.com/feed",
+    "category": "个人发展",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Plausible · 小团队开源产品",
+    "kind": "rss",
+    "url": "https://plausible.io/blog/feed.xml",
+    "category": "个人发展",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Exponent · 技术面试实践",
+    "kind": "rss",
+    "url": "https://www.tryexponent.com/blog/rss/",
+    "category": "个人发展",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "哈佛大学 MCS · 实习与求职",
+    "kind": "rss",
+    "url": "https://careerservices.fas.harvard.edu/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "MIT CAPD · 实习与求职",
+    "kind": "rss",
+    "url": "https://capd.mit.edu/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "LangChain · 智能体开发",
+    "kind": "rss",
+    "url": "https://www.langchain.com/blog/rss.xml",
+    "category": "个人发展",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Asia Financial · 亚洲经济与产业",
+    "kind": "rss",
+    "url": "https://www.asiafinancial.com/feed/",
+    "category": "时事",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "The Conversation · 经济与商业研究",
+    "kind": "rss",
+    "url": "https://theconversation.com/us/business/articles.atom",
+    "category": "时事",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Reasons to be Cheerful · 城市与社区",
+    "kind": "rss",
+    "url": "https://reasonstobecheerful.world/feed/",
+    "category": "生活见闻",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Espresso English · 日常口语与表达",
+    "kind": "rss",
+    "url": "https://www.espressoenglish.net/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "reading": "english",
+    "added": "2026-12"
+  },
+  {
+    "name": "Strange Horizons · 科幻短篇",
+    "kind": "rss",
+    "url": "https://strangehorizons.com/fiction/feed/",
+    "category": "生活见闻",
+    "enabled": true,
+    "reading": "stories",
+    "added": "2026-12"
+  },
+  {
+    "name": "Live Science · 科学与自然",
+    "kind": "rss",
+    "url": "https://www.livescience.com/feeds.xml",
+    "category": "兴趣探索",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "卫报 · 经济与民生",
+    "kind": "rss",
+    "url": "https://www.theguardian.com/business/economics/rss",
+    "category": "时事",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Global Voices · 各地生活",
+    "kind": "rss",
+    "url": "https://globalvoices.org/feed/",
+    "category": "生活见闻",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Necessary Fiction · 每周小说",
+    "kind": "rss",
+    "url": "https://necessaryfiction.com/category/stories/feed/",
+    "category": "生活见闻",
+    "enabled": true,
+    "reading": "stories",
+    "added": "2026-12"
+  },
+  {
+    "name": "Sci.News · 考古与自然科学",
+    "kind": "rss",
+    "url": "https://www.sci.news/feed",
+    "category": "兴趣探索",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "卫报 · 全球发展",
+    "kind": "rss",
+    "url": "https://www.theguardian.com/global-development/rss",
+    "category": "时事",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Grammarphobia · 英语词源与辨析",
+    "kind": "rss",
+    "url": "https://www.grammarphobia.com/blog/feed",
+    "category": "个人发展",
+    "enabled": true,
+    "reading": "english",
+    "added": "2026-12"
+  },
+  {
+    "name": "Nieman Lab · 新闻与传播",
+    "kind": "rss",
+    "url": "https://www.niemanlab.org/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "The Offing · 短篇与随笔",
+    "kind": "rss",
+    "url": "https://www.theoffingmag.com/feed/",
+    "category": "生活见闻",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Daily Writing Tips · 英文写作技巧",
+    "kind": "rss",
+    "url": "https://www.dailywritingtips.com/feed/",
+    "category": "个人发展",
+    "enabled": true,
+    "reading": "english",
+    "added": "2026-12"
+  },
+  {
+    "name": "Nielsen Norman Group · 产品设计与用户研究",
+    "kind": "rss",
+    "url": "https://www.nngroup.com/feed/rss/",
+    "category": "个人发展",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "The Dark · 悬疑奇幻短篇",
+    "kind": "rss",
+    "url": "https://www.thedarkmagazine.com/feed/",
+    "category": "生活见闻",
+    "enabled": true,
+    "reading": "stories",
+    "added": "2026-12"
+  },
+  {
+    "name": "Medievalists · 中世纪历史",
+    "kind": "rss",
+    "url": "https://www.medievalists.net/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Inside Climate News · 气候与社会",
+    "kind": "rss",
+    "url": "https://insideclimatenews.org/feed/",
+    "category": "时事",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Roger Ebert · 电影与影评",
+    "kind": "rss",
+    "url": "https://www.rogerebert.com/feed",
+    "category": "生活见闻",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Cincinnati Review · 文学与写作",
+    "kind": "rss",
+    "url": "https://www.cincinnatireview.com/feed/",
+    "category": "生活见闻",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Electrek · 电动交通与能源",
+    "kind": "rss",
+    "url": "https://electrek.co/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "Universe Today · 天文与航天",
+    "kind": "rss",
+    "url": "https://www.universetoday.com/feed/",
+    "category": "兴趣探索",
+    "enabled": true,
+    "added": "2026-12"
+  },
+  {
+    "name": "3:AM Magazine · 文学与评论",
+    "kind": "rss",
+    "url": "https://www.3ammagazine.com/3am/feed/",
+    "category": "生活见闻",
+    "enabled": true,
+    "added": "2026-12"
+  }
+]
