@@ -2,11 +2,23 @@
   <img src="assets/zhigeng.png" width="72" alt="知更简报图标">
   <h1>知更简报 · ZhiGeng</h1>
   <p>每天两份，读完就合上。</p>
-  <p>Windows 0.41.1　·　Android 1.26.0　·　<a href="LICENSE">MIT</a></p>
-  <p><a href="#windows-快速开始">Windows 运行</a>　·　<a href="android/README.md">Android 构建</a>　·　<a href="#源码导览">源码导览</a></p>
+  <p>
+    <strong><a href="https://github.com/CloudDragon-V/ZhiGeng/releases/download/v0.41.1/ZhiGeng-0.41.1-Windows-x64.zip">下载 Windows 便携版 · 0.41.1</a></strong>
+    　·　
+    <strong><a href="https://github.com/CloudDragon-V/ZhiGeng/releases/download/v0.41.1/ZhiGeng-Android-1.26.0.apk">下载 Android 安装包 · 1.26.0</a></strong>
+  </p>
+  <p><a href="https://github.com/CloudDragon-V/ZhiGeng/releases/latest">发布说明</a>　·　<a href="https://github.com/CloudDragon-V/ZhiGeng/releases/download/v0.41.1/SHA256SUMS.txt">SHA-256 校验值</a>　·　<a href="LICENSE">MIT</a></p>
 </div>
 
 知更简报把公开订阅源、B 站热门视频简介和 GitHub 近期高星项目汇成个人早晚报。你可以自己选来源、定时间、写阅读偏好。每次获取以 10 条为目标，生成一条就能先读一条。
+
+## 下载后怎么用
+
+- **Windows x64**　完整解压 ZIP，打开 `ZhiGeng` 文件夹，双击 `ZhiGeng.exe`。无需安装 Python，请保留旁边的 `_internal` 文件夹。
+- **Android 8.0 及以上**　在手机上打开 APK，按系统提示安装。从旧版升级时，未收藏的旧简报会暂时隐藏，可在「偏好」中点「恢复已清空简报」。
+- **首次阅读**　点「获取 10 条」即可联网更新，不填 API 密钥也能读来源原文。Windows 版默认随登录启动，关闭窗口会留在托盘，可在「偏好与推送」中调整。
+
+想自己构建？查看 [Windows 源码运行说明](#windows-快速开始)、[Android 构建说明](android/README.md) 或 [源码导览](#源码导览)。
 
 ![知更简报 Windows 书桌主题，五篇文章在同一屏展示](docs/preview.png)
 

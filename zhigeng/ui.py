@@ -1592,9 +1592,9 @@ class MainWindow(QMainWindow):
             if final:
                 self._position_pending.pop(name, None)
             else:
-                # Qt first settles wrapping and the modal's former focus widget.
-                    QTimer.singleShot(0, self, lambda: restore(True))
-        QTimer.singleShot(0, restore)
+                # Cancel both deferred passes if their scroll area is destroyed.
+                QTimer.singleShot(0, scroll, lambda: restore(True))
+        QTimer.singleShot(0, scroll, restore)
 
     def render_feed(self, reset_position=False):
         bookmark = self._capture_view("feed", reset_position)

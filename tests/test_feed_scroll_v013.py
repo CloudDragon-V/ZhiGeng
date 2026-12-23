@@ -62,6 +62,24 @@ class FeedScrollTests(unittest.TestCase):
         self.assertTrue(predicate())
         self.settle()
 
+    def test_restore_is_cancelled_when_the_scroll_area_is_destroyed(self):
+        from types import SimpleNamespace
+        from PySide6.QtWidgets import QScrollArea
+        from shiboken6 import delete
+
+        for destroy in (False, True):
+            area = QScrollArea()
+            target = SimpleNamespace(feed_scroll=area, feed_layout=object(),
+                                     _position_generation={}, _position_pending={})
+            with patch("zhigeng.ui.restore_position") as restore:
+                MainWindow._restore_view(target, "feed", object())
+                if destroy:
+                    delete(area)
+                self.settle()
+                self.assertEqual(restore.call_count, 0 if destroy else 2)
+            if not destroy:
+                delete(area)
+
     def seed(self, count=12, prefix="old", date="2026-11-29T08:00:00+08:00"):
         rows = [{"id": f"{prefix}-{i:03}", "title": f"{prefix} 阅读内容 {i+1}",
                  "summary": "本地测试正文，检查向下滚动、阅读位置和简报追加。"*12,

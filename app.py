@@ -320,7 +320,12 @@ def main():
             expanded.impact_button.click()
             assert expanded.source_button.isVisible()
             expanded.source_button.click()
+            # The document can reflow before Qt updates its scrollbar range.
+            # Exercise the final geometry on busy or high-DPI desktops too.
             QTest.qWait(120)
+            deadline = perf_counter() + 2.0
+            while expanded.browser.verticalScrollBar().maximum() and perf_counter() < deadline:
+                QTest.qWait(25)
             assert "原始材料专属段落" in expanded.browser.toPlainText()
             assert "扩展正文第1段" not in expanded.browser.toPlainText()
             assert expanded.browser.verticalScrollBar().maximum() == 0
